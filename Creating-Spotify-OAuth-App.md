@@ -1,4 +1,4 @@
-For Spotify.el to be able to access your playlists and other data, you first need to create an Oauth2 application that will be used by Spotify.el to interact with the Spotify API.
+For Spotify.el to be able to access and modify your playlists and other data, you first need to create an Oauth2 application that will be used by Spotify.el to interact with the Spotify API.
 
 To do that, first to [Create an Application](https://developer.spotify.com/my-applications/#!/applications/create) and give your application a name and a description:
 
