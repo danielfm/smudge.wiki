@@ -13,6 +13,6 @@ At this point, the client ID and the client secret is already available, so set 
 
 Then, scroll down a little bit, type <http://localhost:8591/> as the Redirect URI for the application, and click **Add**:
 
-![Creating a Spotify App 2/2](https://github.com/danielfm/spotify.el/blob/master/img/spotify-app-01.png)
+![Creating a Spotify App 2/2](https://github.com/danielfm/spotify.el/blob/master/img/spotify-app-02.png)
 
 Finally, scroll to the end of the page and hit **Save**.
